@@ -38,8 +38,3 @@ app.listen(3001, () => {
       console.log('Server - Started on port  3000');
 });
 
-
-// iat : Windows portable executable contains a structure called Import Address Table(IAT).
-// IAT is used to resolve the address of imported functions at runtime. It helps in resolving
-// the addresses of DLLs and APIs that are not present in the application itself. When an application.
-// imports a function from a DLL or API, it needs to know where this function is located so

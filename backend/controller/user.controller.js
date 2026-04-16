@@ -81,7 +81,7 @@ export const viewUser = async (req, res) => {
 export const updateUser = async (req, res) => {
     try {
         const userId = req.params._Id;
-        const { name, contactNumber , email, gender, address, Dob,state, city, pincode } = req.body;
+        const { name, contactNumber, email, gender, address, Dob, state, city, pincode } = req.body;
         const image = req.file ? '/uploads/' + req.file.filename : undefined;
 
         const user = await User.findById(userId);
@@ -99,7 +99,7 @@ export const updateUser = async (req, res) => {
         user.state = state || user.state;
         user.city = city || user.city;
         user.pincode = pincode || user.pincode;
-        
+
         if (image) {
             user.image = image;
         }
